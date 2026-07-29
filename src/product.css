@@ -1,0 +1,435 @@
+.packages-section{
+    padding-top:80px;
+    padding-bottom:80px;
+}
+
+
+/* Heading */
+
+.package-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+
+.package-heading h1{
+
+    font-size:48px;
+    font-weight:800;
+    color:#0d6efd;
+    letter-spacing:1px;
+
+}
+
+
+.package-heading p{
+
+    color:#777;
+    font-size:18px;
+
+}
+
+
+
+
+/* Card */
+
+
+.package-card{
+
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.12);
+
+    transition:.5s;
+    height:100%;
+
+}
+
+
+
+.package-card:hover{
+
+    transform:translateY(-15px);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.25);
+
+}
+
+
+
+
+/* Image */
+
+
+.image-box{
+
+    height:260px;
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+.image-box img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s;
+
+}
+
+
+.package-card:hover img{
+
+    transform:scale(1.15);
+
+}
+
+
+
+
+/* Discount */
+
+
+.discount{
+
+    position:absolute;
+
+    top:20px;
+    left:20px;
+
+    background:#ff4757;
+
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-weight:700;
+
+    font-size:14px;
+
+}
+
+
+
+
+/* Heart */
+
+
+.heart{
+
+    position:absolute;
+
+    right:20px;
+    top:20px;
+
+    width:45px;
+    height:45px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:white;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.2);
+
+}
+
+
+
+
+/* Body */
+
+
+.package-body{
+
+    padding:30px;
+
+}
+
+
+
+.package-body h2{
+
+    font-size:26px;
+
+    font-weight:800;
+
+    color:#1e293b;
+
+}
+
+
+
+
+.location{
+
+    color:#64748b;
+
+    font-size:15px;
+
+}
+
+
+
+
+
+/* Information */
+
+
+.info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    background:#f8fafc;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    margin:20px 0;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+
+
+/* Features */
+
+
+.features{
+
+    display:flex;
+
+    gap:10px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:20px;
+
+}
+
+
+.features span{
+
+    background:#e0f2fe;
+
+    color:#0369a1;
+
+    padding:7px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+
+
+
+
+/* Price */
+
+
+.price-area{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.price-area del{
+
+    color:#999;
+
+}
+
+
+.price-area h3{
+
+    color:#0d6efd;
+
+    font-size:35px;
+
+    font-weight:800;
+
+    margin:5px 0;
+
+}
+
+
+
+
+
+/* Button */
+
+
+.booking-btn{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:17px;
+
+    font-weight:700;
+
+
+    background:
+
+    linear-gradient(
+    90deg,
+    #0066ff,
+    #00c6ff
+    );
+
+
+
+    transition:.4s;
+
+}
+
+
+
+.booking-btn:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+
+    0 10px 25px rgba(0,102,255,.4);
+
+}
+
+
+
+
+/* Statistics */
+
+
+.stats{
+
+    margin-top:80px;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #0d6efd,
+    #00c6ff
+    );
+
+
+    border-radius:30px;
+
+    padding:40px;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    text-align:center;
+
+    color:white;
+
+
+}
+
+
+
+.stats h2{
+
+    font-size:40px;
+
+    font-weight:800;
+
+}
+
+
+
+.stats p{
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:768px){
+
+
+.package-heading h1{
+
+    font-size:34px;
+
+}
+
+
+
+.stats{
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+
+
+.package-body{
+
+    padding:20px;
+
+}
+
+
+
+.info{
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+
+}
